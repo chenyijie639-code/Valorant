@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SAGE Path</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,Helvetica,sans-serif;background:#0f1923;color:white;line-height:1.6}
+.navbar{position:fixed;top:0;width:100%;height:76px;padding:0 5vw;background:rgba(9,15,22,.96);display:flex;align-items:center;justify-content:space-between;z-index:999;border-bottom:1px solid rgba(255,255,255,.1)}
+.brand{color:#7cffb2;text-decoration:none;font-weight:900;letter-spacing:2px;font-size:1.35rem}.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:white;text-decoration:none;font-weight:700;font-size:.9rem}.nav-links a:hover{color:#7cffb2}.menu-toggle{display:none;background:none;border:0;color:white;font-size:1.6rem}
+.hero{min-height:100vh;padding:120px 6vw 70px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 20%,#7cffb233,transparent 35%)}
+.icon{font-size:6rem}h1{font-size:clamp(4rem,12vw,9rem);line-height:.9;color:#7cffb2;letter-spacing:4px;text-shadow:0 0 26px #7cffb266}
+.role{color:#d4ffe6;letter-spacing:4px;margin:18px 0 32px;font-weight:800}.video-wrap{width:min(900px,100%);position:relative;padding-top:56.25%;border:3px solid #7cffb2;box-shadow:0 0 35px #7cffb255;background:#000}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.content{max-width:850px;margin:42px auto 0;color:#c5ced7}.content h2{color:#7cffb2;font-size:2rem;margin-bottom:14px}
+.traits{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:24px}.trait{border:1px solid #7cffb2;color:#d4ffe6;padding:10px 16px}
+.btn{display:inline-block;margin-top:34px;padding:14px 30px;background:#7cffb2;color:#071018;text-decoration:none;font-weight:900}footer{text-align:center;padding:34px;color:#7d8995}
+@media(max-width:760px){.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#0c141d;flex-direction:column;padding:22px}.nav-links.open{display:flex}}
+</style></head>
+<body>
+<nav class="navbar"><a class="brand" href="index.html">SAGE</a><button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+<ul class="nav-links"><li><a href="index.html">HOME</a></li><li><a href="index.html#agents">AGENTS</a></li><li><a href="index.html#chatbot">CHATBOT</a></li></ul></nav>
+<main class="hero"><div><div class="icon">💚</div><h1>SAGE</h1><div class="role">THE GUARDIAN SENTINEL</div>
+<div class="video-wrap"><iframe src="https://www.youtube.com/embed/j8cXwof4EWc" title="SAGE Path Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<section class="content"><h2>Your Choice: SAGE</h2><p>You selected Sage. Her healing and defensive abilities support teamwork, protect important areas and give the squad another opportunity to survive.</p><div class="traits"><span class="trait">HEALING</span><span class="trait">DEFENCE</span><span class="trait">TEAMWORK</span></div><a class="btn" href="index.html">BACK TO START</a></section></div></main>
+<footer>VALORANT Branching Narrative Project</footer></body></html>
